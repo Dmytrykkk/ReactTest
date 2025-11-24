@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ReactTest/static/css/main.40deccba.css",
+    "main.js": "/ReactTest/static/js/main.4a8c1f4a.js",
+    "index.html": "/ReactTest/index.html",
+    "main.40deccba.css.map": "/ReactTest/static/css/main.40deccba.css.map",
+    "main.4a8c1f4a.js.map": "/ReactTest/static/js/main.4a8c1f4a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.40deccba.css",
+    "static/js/main.4a8c1f4a.js"
+  ]
+}
